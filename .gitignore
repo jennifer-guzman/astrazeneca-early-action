@@ -21,6 +21,9 @@ pnpm-debug.log*
 lerna-debug.log*
 *.log
 
+# Claude Code
+.claude/
+
 # editor / OS
 .vscode/*
 !.vscode/extensions.json

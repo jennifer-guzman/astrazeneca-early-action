@@ -240,10 +240,4 @@ export const defense = {
     'Show the blue ocean, not the red one.',
     'End with the global scale story.',
   ],
-  team: [
-    { name: 'Team Member 1', role: 'Strategy Lead' },
-    { name: 'Team Member 2', role: 'Clinical Lead' },
-    { name: 'Team Member 3', role: 'Technical Lead' },
-    { name: 'Team Member 4', role: 'Finance Lead' },
-  ],
 }
