@@ -1,5 +1,7 @@
 # AstraZeneca × EDHEC — From 84% Late to Early Action
 
+Full case study at https://namanmehta.dev/work/astrazeneca-early-action
+
 A React + Vite presentation site for the EDHEC Global MBA Industry Acceleration Project
 on AstraZeneca and AI for lung cancer.
 
